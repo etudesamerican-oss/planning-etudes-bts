@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning BTS Intelligent</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <meta name="theme-color" content="#0f172a">
+</head>
+
+<body>
+
+    <!-- ================= HEADER MINIMAL ================= -->
+    <header class="header">
+        <h1>📅 Planning Etudes BTS Intelligent</h1>
+    </header>
+
+    <!-- ================= NAV ================= -->
+    <div class="nav">
+        <button onclick="prevWeek()">⬅️</button>
+        <span id="weekLabel">Semaine 1</span>
+        <button onclick="nextWeek()">➡️</button>
+    </div>
+
+    <!-- ================= CONTAINER ================= -->
+    <main class="container">
+
+        <!-- =========================
+📊 SECTION 0 : STRUCTURE BTS GÉNIE LOGICIEL
+========================= -->
+
+        <section class="week active section-zero-mode" id="section0">
+
+            <h2>📊 STRUCTURE BTS GÉNIE LOGICIEL</h2>
+
+            <div class="week-note">
+                ⚠️ IMPORTANT<br>
+                NE COCHER UNIQUEMENT LES MATIÈRES SUR LESQUELLES TU ES DÉJÀ BIEN PRÉPARÉ POUR AFFRONTER LE BTS<br>
+                CETTE SECTION SERT À ÉVALUER TON NIVEAU RÉEL, PAS À APPRENDRE<br>
+                SOIS HONNÊTE AVEC TOI-MÊME
+            </div>
+
+            <div class="section0-stats">
+
+                <div class="stat-box">
+                    <h3>📊 Matières prêtes</h3>
+                    <p><span id="readyCount">0</span> / <span id="totalCount">9</span></p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>🔥 État mental BTS</h3>
+                    <p id="section0Message">Évalue honnêtement tes compétences</p>
+                </div>
+
+            </div>
+
+            <!-- TRÈS FRÉQUENT -->
+            <div class="day">
+
+                <h3>🔥 MATIÈRES PRINCIPALES (TRÈS FRÉQUENTES)</h3>
+
+                <div class="task" data-id="meta_prog">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Programmation (≈ 30%)</strong>
+                        <p>POO • Web • Algorithmes • Structures de données</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="meta_maths">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Maths (≈ 25%)</strong>
+                        <p>Algèbre • Analyse • Probabilité • Statistiques</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="meta_eps">
+                    <input type="checkbox">
+                    <div>
+                        <strong>EPS / Informatique (≈ 20%)</strong>
+                        <p>MERISE • UML • Algorithmes • Structures données</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- MOYEN -->
+            <div class="day">
+
+                <h3>⚡ MATIÈRES MOYENNES</h3>
+
+                <div class="task" data-id="meta_reseaux">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Réseaux & Systèmes (≈ 10%)</strong>
+                        <p>OSI • Sécurité • Administration réseau</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="meta_sys">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Système Informatique (≈ 8%)</strong>
+                        <p>OS • Architecture • Multimédia • Algèbre de Boole</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="meta_eco">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Économie (≈ 5%)</strong>
+                        <p>Entreprise • Organisation • Création</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FAIBLE -->
+            <div class="day">
+
+                <h3>📘 MATIÈRES FAIBLES</h3>
+
+                <div class="task" data-id="meta_droit">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Droit & Éthique (≈ 3%)</strong>
+                        <p>Droit civil • travail • sociétés</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="meta_compta">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Comptabilité (≈ 3%)</strong>
+                        <p>Générale • Analytique</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="meta_langues">
+                    <input type="checkbox">
+                    <div>
+                        <strong>Langues (≈ 4%)</strong>
+                        <p>Anglais • Français</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ===================================================== -->
+        <!-- ===================== SEMAINE 1 ===================== -->
+        <!-- ===================================================== -->
+        <section class="week active" id="week1">
+
+            <h2>📅 SEMAINE 1 : REMISE À NIVEAU (04 MAI → 10 MAI)</h2>
+
+            <div class="week-note">
+                ⚠️ IMPORTANT
+                <br>
+                AUCUNE LECTURE PASSIVE
+                <br>
+                TOUJOURS ÉCRIRE + REFAIRE
+                <br>
+                CORRIGER IMMÉDIATEMENT LES ERREURS
+            </div>
+
+            <!-- LUNDI -->
+            <div class="day">
+                <h3>🔵 LUNDI 04 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_l1_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS (Algèbre linéaire)</strong>
+                        <p>Matrices, opérations, exercices</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_l1_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : MATHS (BTS)</strong>
+                        <p>5 exercices + correction</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_l1_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : Économie</strong>
+                        <p>Offre, demande, marché</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_l1_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : Français</strong>
+                        <p>Lecture + résumé + vocabulaire</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MARDI -->
+            <div class="day">
+                <h3>🔵 MARDI 05 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_m2_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : Algèbre de Boole</strong>
+                        <p>AND, OR, NOT + tables de vérité</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_m2_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : Exercices</strong>
+                        <p>Simplification logique</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_m2_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : Comptabilité</strong>
+                        <p>Bilan, actif / passif</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_m2_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : Anglais</strong>
+                        <p>Vocabulaire BTS + phrases</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MERCREDI -->
+            <div class="day">
+                <h3>🔵 MERCREDI 06 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_w3_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : Probabilités</strong>
+                        <p>Événements + calculs</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_w3_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : Exercices</strong>
+                        <p>Dés, cartes, problèmes BTS</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_w3_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : Économie</strong>
+                        <p>Types d’entreprises</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_w3_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : Français</strong>
+                        <p>Analyse de texte</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JEUDI -->
+            <div class="day">
+                <h3>🔵 JEUDI 07 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_j4_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : Statistiques</strong>
+                        <p>Moyenne, médiane, mode</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_j4_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : Exercices</strong>
+                        <p>Tableaux + interprétation</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_j4_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : Comptabilité</strong>
+                        <p>Enregistrements simples</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_j4_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : Droit</strong>
+                        <p>Notions de base</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VENDREDI -->
+            <div class="day">
+                <h3>🔵 VENDREDI 08 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_v5_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : Révision mixte</strong>
+                        <p>Boole + Probabilité</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_v5_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : Exercices BTS</strong>
+                        <p>Sujet chronométré</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_v5_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : Réseaux</strong>
+                        <p>OSI + bases réseau</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_v5_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : Anglais</strong>
+                        <p>Compréhension texte</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SAMEDI -->
+            <div class="day">
+                <h3>🔵 SAMEDI 09 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_s6_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : Sujet BTS</strong>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_s6_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : Correction</strong>
+                        <p>Analyse erreurs</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_s6_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : Programmation</strong>
+                        <p>POO, classes, objets</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_s6_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : Exercices code</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIMANCHE -->
+            <div class="day">
+                <h3>🔴 DIMANCHE 10 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w1_d7_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>13H00 – 15H00 : Examen blanc Maths</strong>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_d7_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>15H00 – 17H00 : Éco + Compta</strong>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w1_d7_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>17H00 – 19H00 : Correction</strong>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ================= WEEK 2+ ================= -->
+        <section class="week" id="week2">
+            <h2>📅 SEMAINE 2 : BTS BLANC (11 MAI → 17 MAI)</h2>
+
+            <div class="week-note">
+                ⚠️ IMPORTANT (SEMAINE 2)
+                <br>
+                TU DOIS TRAVAILLER COMME EN EXAMEN
+                <br>
+                PAS DE PAUSE LONGUE
+                <br>
+                CHRONO OBLIGATOIRE
+                <br>
+                CORRECTION OBLIGATOIRE
+            </div>
+
+            <!-- ================= LUNDI ================= -->
+            <div class="day">
+                <h3>🔥 LUNDI 11 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_l1_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : EPS (MERISE)</strong>
+                        <p>MCD, entités, cardinalités</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_l1_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : MERISE EXERCICES</strong>
+                        <p>Cas pratiques + MCD complet</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_l1_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : SYSTÈME INFORMATIQUE</strong>
+                        <p>CPU, RAM, disque</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_l1_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : SCHÉMAS</strong>
+                        <p>Machine de Von Neumann</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MARDI ================= -->
+            <div class="day">
+                <h3>🔥 MARDI 12 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_m2_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : FRANÇAIS</strong>
+                        <p>Dissertation structure</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_m2_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : PRATIQUE</strong>
+                        <p>Plan + rédaction BTS</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_m2_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : DROIT</strong>
+                        <p>Droit du travail</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_m2_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : CAS PRATIQUE</strong>
+                        <p>Situation juridique</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MERCREDI ================= -->
+            <div class="day">
+                <h3>🔥 MERCREDI 13 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_w3_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : ANGLAIS</strong>
+                        <p>Compréhension texte</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_w3_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : EXERCICES</strong>
+                        <p>Réponses BTS structurées</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_w3_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ÉCONOMIE</strong>
+                        <p>Création entreprise</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_w3_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : ORGANISATION</strong>
+                        <p>Structure hiérarchique</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= JEUDI ================= -->
+            <div class="day">
+                <h3>🔥 JEUDI 14 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_j4_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Révision globale</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_j4_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : SUJET BTS</strong>
+                        <p>Examen chronométré</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_j4_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : RÉSEAUX</strong>
+                        <p>Modèle OSI</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_j4_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : ADMIN RÉSEAU</strong>
+                        <p>Configuration base</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= VENDREDI ================= -->
+            <div class="day">
+                <h3>🔥 VENDREDI 15 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_v5_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : PROGRAMMATION</strong>
+                        <p>Structures de données</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_v5_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : PRATIQUE</strong>
+                        <p>Algorithmes simples</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_v5_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ALGORITHMIQUE</strong>
+                        <p>Pseudo-code</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_v5_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : EXERCICES</strong>
+                        <p>3 algorithmes simples</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= SAMEDI ================= -->
+            <div class="day">
+                <h3>🔥 SAMEDI 16 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_s6_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 06H00 : SIMULATION BTS</strong>
+                        <p>Maths examen complet</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_s6_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 20H00 : CORRECTION</strong>
+                        <p>Erreurs + fiches</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= DIMANCHE ================= -->
+            <div class="day">
+                <h3>🔴 DIMANCHE 17 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w2_d7_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>13H00 – 15H00 : SIMULATION 2</strong>
+                        <p>Économie + Droit</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_d7_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>15H00 – 17H00 : COMPTABILITÉ</strong>
+                        <p>Exercices complets</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w2_d7_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>17H00 – 19H00 : CORRECTION</strong>
+                        <p>Récap + fiches</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="week" id="week3">
+
+            <h2>📅 SEMAINE 3 : CORRECTION + CONSOLIDATION (18 MAI → 24 MAI)</h2>
+
+            <div class="week-note">
+                ⚠️ IMPORTANT (SEMAINE 3)
+                <br>
+                TU DOIS COMPRENDRE TES ERREURS, PAS JUSTE LES VOIR
+                <br>
+                CHAQUE ERREUR DOIT ÊTRE TRANSFORMÉE EN EXERCICE
+                <br>
+                ON PASSE DU “JE SAIS” AU “JE MAÎTRISE”
+            </div>
+
+            <!-- ================= LUNDI ================= -->
+            <div class="day">
+                <h3>🔵 LUNDI 18 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_l1_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Correction BTS blanc + erreurs</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_l1_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : RENFORCEMENT</strong>
+                        <p>Algèbre + probabilité</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_l1_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ÉCONOMIE</strong>
+                        <p>Correction + notions faibles</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_l1_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : RÉVISION ACTIVE</strong>
+                        <p>Fiches + schémas</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MARDI ================= -->
+            <div class="day">
+                <h3>🔵 MARDI 19 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_m2_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : RÉSEAUX</strong>
+                        <p>Correction BTS blanc</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_m2_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : PRATIQUE</strong>
+                        <p>OSI + configuration simple</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_m2_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : FRANÇAIS</strong>
+                        <p>Correction dissertation</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_m2_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : PRATIQUE</strong>
+                        <p>Rédaction courte</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MERCREDI ================= -->
+            <div class="day">
+                <h3>🔵 MERCREDI 20 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_w3_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : COMPTABILITÉ</strong>
+                        <p>Correction exercices</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_w3_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : PRATIQUE</strong>
+                        <p>Bilan + enregistrement</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_w3_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ANGLAIS</strong>
+                        <p>Vocabulaire + compréhension</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_w3_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : EXERCICES</strong>
+                        <p>Questions BTS</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= JEUDI ================= -->
+            <div class="day">
+                <h3>🔵 JEUDI 21 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_j4_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : PROGRAMMATION</strong>
+                        <p>Correction algorithmes</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_j4_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : PRATIQUE</strong>
+                        <p>POO + structures données</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_j4_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : EPS</strong>
+                        <p>Correction erreurs</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_j4_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : EXERCICES</strong>
+                        <p>Pseudo-code</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= VENDREDI ================= -->
+            <div class="day">
+                <h3>🔵 VENDREDI 22 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_v5_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Sujet chronométré</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_v5_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : CORRECTION</strong>
+                        <p>Refaire erreurs</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_v5_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : DROIT</strong>
+                        <p>Cas pratiques</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_v5_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : ÉTHIQUE</strong>
+                        <p>Résumé + exemples</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= SAMEDI ================= -->
+            <div class="day">
+                <h3>🔵 SAMEDI 23 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_s6_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 06H00 : SIMULATION BTS</strong>
+                        <p>Programmation + réseaux</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_s6_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 20H00 : CORRECTION</strong>
+                        <p>Erreurs + fiches</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= DIMANCHE ================= -->
+            <div class="day">
+                <h3>🔴 DIMANCHE 24 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w3_d7_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>13H00 – 15H00 : SIMULATION</strong>
+                        <p>Économie + Droit</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_d7_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>15H00 – 17H00 : COMPTABILITÉ</strong>
+                        <p>Examen complet</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w3_d7_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>17H00 – 19H00 : CORRECTION</strong>
+                        <p>Faiblesses restantes</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="week" id="week4">
+
+            <h2>📅 SEMAINE 4 : MODE EXAMEN INTENSIF (25 MAI → 31 MAI)</h2>
+
+            <div class="week-note">
+                ⚠️ IMPORTANT SEMAINE 4
+                <br>
+                TU DOIS TRAITER CHAQUE SUJET COMME LE VRAI EXAMEN
+                <br>
+                PAS DE LECTURE PASSIVE
+                <br>
+                CHRONO OBLIGATOIRE
+                <br>
+                CORRECTION OBLIGATOIRE
+            </div>
+
+            <!-- ================= LUNDI ================= -->
+            <div class="day">
+                <h3>🔵 LUNDI 25 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_l1_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Sujet BTS complet (algèbre + probabilité)</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_l1_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : CORRECTION</strong>
+                        <p>Analyse erreurs + reprise</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_l1_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ÉCONOMIE</strong>
+                        <p>Sujet BTS économie</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_l1_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : CORRECTION</strong>
+                        <p>Fiches express</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MARDI ================= -->
+            <div class="day">
+                <h3>🔵 MARDI 26 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_m2_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : PROGRAMMATION</strong>
+                        <p>Algorithmes type examen</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_m2_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : PRATIQUE</strong>
+                        <p>POO + structures données</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_m2_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : RÉSEAUX</strong>
+                        <p>OSI + configuration</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_m2_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : EXERCICES</strong>
+                        <p>QCM + schémas</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MERCREDI ================= -->
+            <div class="day">
+                <h3>🔵 MERCREDI 27 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_w3_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Sujet chronométré</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_w3_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : CORRECTION</strong>
+                        <p>Refaire erreurs</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_w3_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : COMPTABILITÉ</strong>
+                        <p>Exercices complets</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_w3_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : CORRECTION</strong>
+                        <p>Écriture comptable correcte</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= JEUDI ================= -->
+            <div class="day">
+                <h3>🔵 JEUDI 28 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_j4_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : EPS MERISE</strong>
+                        <p>MCD complet</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_j4_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : UML</strong>
+                        <p>Diagrammes cas pratiques</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_j4_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : DROIT</strong>
+                        <p>Cas pratique BTS</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_j4_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : ÉTHIQUE</strong>
+                        <p>Révision express</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= VENDREDI ================= -->
+            <div class="day">
+                <h3>🔵 VENDREDI 29 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_v5_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : ANGLAIS</strong>
+                        <p>Compréhension texte</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_v5_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : EXAMEN ANGLAIS</strong>
+                        <p>Questions + réponses</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_v5_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : FRANÇAIS</strong>
+                        <p>Dissertation rapide</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_v5_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : CORRECTION</strong>
+                        <p>Structure parfaite</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= SAMEDI ================= -->
+            <div class="day">
+                <h3>🔵 SAMEDI 30 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_s6_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 06H00 : SIMULATION BTS</strong>
+                        <p>Maths + programmation</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_s6_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 20H00 : CORRECTION</strong>
+                        <p>Erreurs critiques</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= DIMANCHE ================= -->
+            <div class="day">
+                <h3>🔴 DIMANCHE 31 MAI</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w4_d7_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>13H00 – 15H00 : SIMULATION</strong>
+                        <p>Économie + droit</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_d7_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>15H00 – 17H00 : COMPTABILITÉ</strong>
+                        <p>Examen complet</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w4_d7_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>17H00 – 19H00 : CORRECTION</strong>
+                        <p>Points faibles restants</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="week" id="week5">
+
+            <h2>📅 SEMAINE 5 : RÉVISION FINALE + MÉMOIRE (01 JUIN → 08 JUIN)</h2>
+
+            <div class="week-note">
+                ⚠️ IMPORTANT SEMAINE 5
+                <br>
+                C’EST LA DERNIÈRE PHASE AVANT L’EXAMEN
+                <br>
+                AUCUNE DISTRACTION
+                <br>
+                PRIORITÉ : MÉMOIRE + RAPIDITÉ + PRÉCISION
+                <br>
+                OBJECTIF : ÊTRE PRÊT LE JOUR J
+            </div>
+
+            <!-- ================= LUNDI ================= -->
+            <div class="day">
+                <h3>🔵 LUNDI 01 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_l1_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Fiches formules + algèbre + probabilité</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_l1_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : EXERCICES</strong>
+                        <p>3 exercices BTS chronométrés</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_l1_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ÉCONOMIE</strong>
+                        <p>Fiche synthèse + schémas</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_l1_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : COMPTABILITÉ</strong>
+                        <p>Bilan + enregistrements</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MARDI ================= -->
+            <div class="day">
+                <h3>🔵 MARDI 02 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_m2_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : PROGRAMMATION</strong>
+                        <p>Rappel POO + structures</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_m2_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : EXERCICES</strong>
+                        <p>Algorithmes simples</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_m2_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : FRANÇAIS</strong>
+                        <p>Plan dissertation BTS</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_m2_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : RÉDACTION</strong>
+                        <p>Texte court</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= MERCREDI ================= -->
+            <div class="day">
+                <h3>🔵 MERCREDI 03 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_w3_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : RÉSEAUX</strong>
+                        <p>OSI + protocoles</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_w3_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : SCHÉMAS</strong>
+                        <p>Réseaux complets</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_w3_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : COMPTABILITÉ</strong>
+                        <p>Exercices rapides</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_w3_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : CORRECTION</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= JEUDI ================= -->
+            <div class="day">
+                <h3>🔵 JEUDI 04 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_j4_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : EPS MERISE</strong>
+                        <p>MCD + MLD révision</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_j4_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : UML</strong>
+                        <p>Diagrammes rapides</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_j4_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : DROIT</strong>
+                        <p>Fiches synthèse</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_j4_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : ANGLAIS</strong>
+                        <p>Vocabulaire BTS</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= VENDREDI ================= -->
+            <div class="day">
+                <h3>🔵 VENDREDI 05 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_v5_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 04H30 : MATHS</strong>
+                        <p>Révision générale</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_v5_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>04H30 – 06H00 : EXERCICES</strong>
+                        <p>Chronométrés</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_v5_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 19H00 : ÉCONOMIE</strong>
+                        <p>Dernières fiches</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_v5_4">
+                    <input type="checkbox">
+                    <div>
+                        <strong>19H00 – 20H00 : FRANÇAIS</strong>
+                        <p>Résumé express</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= SAMEDI ================= -->
+            <div class="day">
+                <h3>🔵 SAMEDI 06 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_s6_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 06H00 : SIMULATION GÉNÉRALE</strong>
+                        <p>Maths + programmation</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_s6_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 20H00 : CORRECTION</strong>
+                        <p>Erreurs critiques + fiches</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= DIMANCHE ================= -->
+            <div class="day">
+                <h3>🔴 DIMANCHE 07 JUIN</h3>
+                <p class="day-progress">Progression : <span class="day-percent">0%</span></p>
+
+                <div class="task" data-id="w5_d7_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>13H00 – 15H00 : SIMULATION</strong>
+                        <p>Économie + droit</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_d7_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>15H00 – 17H00 : COMPTABILITÉ</strong>
+                        <p>Examen complet</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="w5_d7_3">
+                    <input type="checkbox">
+                    <div>
+                        <strong>17H00 – 19H00 : RÉVISION GLOBALE</strong>
+                        <p>Fiches toutes matières</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="week" id="week6">
+
+            <h2>🔴 VEILLE EXAMEN + CONSEILS STRATÉGIQUES</h2>
+
+            <div class="week-note">
+                ⚠️ RÈGLES CRITIQUES
+                <br>
+                PAS DE NOUVEAU COURS
+                <br>
+                PAS DE STRESS D’APPRENTISSAGE
+                <br>
+                UNIQUEMENT MÉMOIRE ACTIVE
+                <br>
+                SOMMEIL = PRIORITÉ ABSOLUE
+            </div>
+
+            <!-- ================= VEILLE ================= -->
+            <div class="day">
+                <h3>🔴 LUNDI (VEILLE EXAMEN)</h3>
+
+                <div class="task" data-id="veille_1">
+                    <input type="checkbox">
+                    <div>
+                        <strong>03H30 – 06H00 : RÉVISION ULTRA LÉGÈRE</strong>
+                        <p>Lecture fiches + formules clés uniquement</p>
+                    </div>
+                </div>
+
+                <div class="task" data-id="veille_2">
+                    <input type="checkbox">
+                    <div>
+                        <strong>18H00 – 20H00 : RELAXATION COGNITIVE</strong>
+                        <p>Pas d’exercices difficiles, repos mental</p>
+                    </div>
+                </div>
+
+                <div class="week-note">
+                    🧠 CONSEIL IMPORTANT :
+                    NE FORCE PAS TON CERVEAU
+                    TU AS DÉJÀ FAIT LE TRAVAIL
+                    MAINTENANT TU STABILISES
+                </div>
+            </div>
+
+            <!-- ================= CONSEIL JOUR 1 ================= -->
+            <div class="day">
+                <h3>📌 JOUR D’ÉPREUVE : ORGANISATION GLOBALE</h3>
+
+                <div class="week-note">
+                    🧠 STRATÉGIE GÉNÉRALE :
+                    <br><br>
+                    ✔ Lire tout le sujet avant de commencer
+                    ✔ Commencer par les exercices faciles
+                    ✔ Gérer le temps (ne jamais bloquer longtemps)
+                    ✔ Relire obligatoirement à la fin
+                    ✔ Garder 10 minutes pour vérification
+                </div>
+            </div>
+
+            <!-- ================= ORDRE EXAMEN ================= -->
+            <div class="day">
+                <h3>📚 ORDRE DES ÉPREUVES (STRATÉGIE D’ADAPTATION)</h3>
+
+                <div class="week-note">
+                    🔵 JOUR 1 : Maths + Système Informatique
+                    🔵 JOUR 2 : Français + Droit + Comptabilité
+                    🔵 JOUR 3 : Anglais + Économie + Réseaux
+                    🔵 JOUR 4 : Mathématiques + Algorithmique
+                    🔵 JOUR 5 : Programmation
+
+                    <br><br>
+
+                    🧠 CONSEIL :
+                    <br>
+                    PRIORISE TES POINTS FORTS POUR GAGNER DES POINTS RAPIDEMENT
+                    PUIS REVIENS SUR LES EXERCICES DIFFICILES
+                </div>
+            </div>
+
+            <!-- ================= CONSEILS FINALS ================= -->
+            <div class="day">
+                <h3>🔥 CONSEILS DE PERFORMANCE FINALE</h3>
+
+                <div class="week-note">
+                    ✔ DORS AU MOINS 7H PAR NUIT
+                    ✔ ÉVITE LES RÉVISIONS DE DERNIÈRE MINUTE STRESSANTES
+                    ✔ PAS DE COMPARAISON AVEC LES AUTRES
+                    ✔ GÈRE TON TEMPS COMME UNE ARME
+                    ✔ RESTE CALME MÊME SI TU BLOQUES
+                    ✔ LE JOUR J = DISCIPLINE + MÉTHODE
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER STATS ================= -->
+    <footer class="footer">
+
+        <div id="weeklyStats">
+            <div class="week-stats">
+                <div id="motivationBox" class="motivation-box">
+                    <h3>📊 Statut hebdomadaire</h3>
+
+                    <p>Score : <span id="weekScore">0%</span></p>
+
+                    <p id="weekMessage">Continue à travailler…</p>
+
+                    <div id="badgeContainer"></div>
+                </div>
+            </div>
+
+            <!-- =========================
+     📊 DASHBOARD MOTIVATION BTS
+========================= -->
+
+            <div class="dashboard-box">
+
+                <!-- 📊 PROGRESSION -->
+                <div class="stats-card">
+                    <h3>📊 Statistiques hebdomadaires</h3>
+
+                    <p>✔ Objectifs réalisés :
+                        <span id="weekDone">0</span> /
+                        <span id="weekTotal">0</span>
+                    </p>
+
+                    <p>📈 Progression :
+                        <span id="weekProgress">0%</span>
+                    </p>
+                </div>
+
+                <!-- 🏅 RANG -->
+                <div class="rank-card">
+                    <h3>🏅 Rang BTS</h3>
+                    <div id="rankBox">
+                        Niveau : <span id="rankName" class="rank-bronze">Bronze</span>
+                    </div>
+                </div>
+
+                <!-- 🔥 MOTIVATION -->
+                <div class="motivation-card">
+                    <h3>🔥 Motivation</h3>
+
+                    <div class="score-box">
+                        Score : <span id="weekScore">0%</span>
+                    </div>
+
+                    <p id="weekMessage">
+                        Commence ton travail sérieusement 💪
+                    </p>
+
+                    <div id="badgeContainer"></div>
+                </div>
+
+                <!-- 📊 GRAPH BUTTON -->
+                <div class="graph-container">
+                    <button class="graph-btn" onclick="toggleGraph()">
+                        📊 Voir progression globale BTS
+                    </button>
+
+                    <div class="chart-wrapper" style="display:none;">
+                        <canvas id="progressChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
